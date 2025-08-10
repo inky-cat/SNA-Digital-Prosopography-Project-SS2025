@@ -1,0 +1,84 @@
+{
+  "Astapor": [
+    {
+      "event": "Daenerys witnesses the Walk of Punishment",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont", "Barristan Selmy", "Condemned slave"]
+    },
+    {
+      "event": "Daenerys bargains for the Unsullied",
+      "participants": ["Daenerys Targaryen", "Kraznys mo Nakloz", "Missandei", "Jorah Mormont", "Barristan Selmy"]
+    },
+    {
+      "event": "Daenerys speaks with Missandei",
+      "participants": ["Daenerys Targaryen", "Missandei"]
+    }
+  ],
+  "Beyond the Wall": [
+    {
+      "event": "Jon sees the aftermath at the Fist",
+      "participants": ["Jon Snow", "Mance Rayder", "Ygritte", "Tormund Giantsbane", "Orell"]
+    },
+    {
+      "event": "Mance plans the attack on Castle Black",
+      "participants": ["Mance Rayder", "Jon Snow", "Tormund Giantsbane"]
+    },
+    {
+      "event": "Night's Watch survivors reach Craster's Keep",
+      "participants": ["Jeor Mormont", "Samwell Tarly", "Craster", "Gilly"]
+    }
+  ],
+  "Riverrun": [
+    {
+      "event": "Hoster Tully's funeral",
+      "participants": ["Robb Stark", "Catelyn Stark", "Talisa Stark", "Edmure Tully", "Brynden Tully"]
+    },
+    {
+      "event": "Catelyn mourns with Brynden",
+      "participants": ["Catelyn Stark", "Brynden Tully"]
+    },
+    {
+      "event": "War council discusses strategy",
+      "participants": ["Robb Stark", "Edmure Tully", "Brynden Tully"]
+    },
+    {
+      "event": "Talisa tends to Lannister prisoners",
+      "participants": ["Talisa Stark", "Willem Lannister", "Martyn Lannister"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Small Council meeting",
+      "participants": ["Tywin Lannister", "Tyrion Lannister", "Cersei Lannister", "Petyr Baelish", "Varys", "Pycelle"]
+    },
+    {
+      "event": "Tyrion takes over as Master of Coin",
+      "participants": ["Tyrion Lannister", "Bronn", "Podrick Payne", "Ros"]
+    }
+  ],
+  "Dragonstone": [
+    {
+      "event": "Melisandre prepares to depart",
+      "participants": ["Stannis Baratheon", "Melisandre"]
+    }
+  ],
+  "The North": [
+    {
+      "event": "Theon escapes and is recaptured",
+      "participants": ["Theon Greyjoy", "Mysterious savior"]
+    }
+  ],
+  "Riverlands": [
+    {
+      "event": "Arya and Hot Pie part ways",
+      "participants": ["Arya Stark", "Gendry", "Hot Pie", "Thoros of Myr"]
+    },
+    {
+      "event": "Jaime and Brienne captured by Boltons",
+      "participants": ["Jaime Lannister", "Brienne of Tarth", "Locke"]
+    },
+    {
+      "event": "Jaime loses his hand",
+      "participants": ["Jaime Lannister", "Locke", "Bolton soldiers"]
+    }
+  ]
+}

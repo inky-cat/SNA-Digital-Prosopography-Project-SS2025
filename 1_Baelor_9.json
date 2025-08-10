@@ -1,0 +1,66 @@
+{
+  "The Twins (Riverlands)": [
+    {
+      "event": "Robb negotiates with Walder Frey",
+      "participants": ["Robb Stark", "Catelyn Stark", "Walder Frey"]
+    }
+  ],
+  "Lannister Camp": [
+    {
+      "event": "Tyrion learns his battle role",
+      "participants": ["Tyrion Lannister", "Tywin Lannister"]
+    },
+    {
+      "event": "Tyrion's drinking game with Shae",
+      "participants": ["Tyrion Lannister", "Shae", "Bronn"]
+    },
+    {
+      "event": "Battle of the Green Fork",
+      "participants": ["Tyrion Lannister", "Bronn"]
+    }
+  ],
+  "Whispering Wood": [
+    {
+      "event": "Jaime Lannister captured",
+      "participants": ["Robb Stark", "Jaime Lannister", "Catelyn Stark"]
+    }
+  ],
+  "Castle Black": [
+    {
+      "event": "Jeor gifts Longclaw to Jon",
+      "participants": ["Jon Snow", "Jeor Mormont"]
+    },
+    {
+      "event": "Aemon reveals Targaryen heritage",
+      "participants": ["Maester Aemon", "Jon Snow", "Samwell Tarly"]
+    }
+  ],
+  "Dothraki Sea": [
+    {
+      "event": "Drogo's condition worsens",
+      "participants": ["Daenerys Targaryen", "Khal Drogo", "Jorah Mormont"]
+    },
+    {
+      "event": "Mirri Maz Duur's blood magic",
+      "participants": ["Daenerys Targaryen", "Mirri Maz Duur", "Qotho"]
+    },
+    {
+      "event": "Daenerys goes into labor",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Varys urges Ned to confess",
+      "participants": ["Eddard Stark", "Varys"]
+    },
+    {
+      "event": "Arya witnesses Ned's execution",
+      "participants": ["Arya Stark", "Yoren"]
+    },
+    {
+      "event": "Ned's public confession and execution",
+      "participants": ["Eddard Stark", "Joffrey Baratheon", "Sansa Stark", "Ilyn Payne"]
+    }
+  ]
+}

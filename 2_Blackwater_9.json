@@ -1,0 +1,58 @@
+{
+  "King's Landing": [
+    {
+      "event": "Pre-battle preparations",
+      "participants": ["Tyrion Lannister", "Shae", "Varys", "Bronn", "Sandor Clegane"]
+    },
+    {
+      "event": "Wildfire explosion",
+      "participants": ["Tyrion Lannister", "Bronn", "Stannis Baratheon", "Davos Seaworth", "Matthos Seaworth"]
+    },
+    {
+      "event": "Stannis leads the assault",
+      "participants": ["Stannis Baratheon", "Tyrion Lannister"]
+    },
+    {
+      "event": "The Hound's breakdown",
+      "participants": ["Sandor Clegane", "Lancel Lannister", "Bronn"]
+    },
+    {
+      "event": "Cersei's preparations in Maegor's Holdfast",
+      "participants": ["Cersei Lannister", "Sansa Stark", "Shae", "Ilyn Payne"]
+    },
+    {
+      "event": "Tyrion rallies the troops",
+      "participants": ["Tyrion Lannister", "City Watch soldiers"]
+    },
+    {
+      "event": "Tyrion's sortie and injury",
+      "participants": ["Tyrion Lannister", "Mandon Moore", "Podrick Payne"]
+    },
+    {
+      "event": "Sansa comforts the women",
+      "participants": ["Sansa Stark", "Shae", "Court ladies"]
+    },
+    {
+      "event": "The Hound offers to take Sansa north",
+      "participants": ["Sandor Clegane", "Sansa Stark"]
+    },
+    {
+      "event": "Cersei prepares to poison Tommen",
+      "participants": ["Cersei Lannister", "Tommen Baratheon"]
+    },
+    {
+      "event": "Tywin and Loras arrive with reinforcements",
+      "participants": ["Tywin Lannister", "Loras Tyrell", "Cersei Lannister"]
+    }
+  ],
+  "Blackwater Bay": [
+    {
+      "event": "Naval battle and wildfire trap",
+      "participants": ["Stannis Baratheon", "Davos Seaworth", "Tyrion Lannister", "Bronn"]
+    },
+    {
+      "event": "Lannister-Tyrell forces arrive",
+      "participants": ["Tywin Lannister", "Loras Tyrell", "Stannis Baratheon"]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "In the North": [
+    {
+      "event": "Jon and Ygritte make their way to Castle Black",
+      "participants": ["Jon Snow", "Ygritte", "Tormund"]
+    },
+    {
+      "event": "Jon confronts Orell",
+      "participants": ["Jon Snow", "Orell", "Ygritte"]
+    },
+    {
+      "event": "Orell confronts Ygritte",
+      "participants": ["Orell", "Ygritte"]
+    },
+    {
+      "event": "Theon is seduced and then tortured",
+      "participants": ["Theon Greyjoy", "Boy"]
+    },
+    {
+      "event": "Bran's party makes camp",
+      "participants": ["Bran Stark", "Osha", "Meera Reed", "Jojen Reed"]
+    }
+  ],
+  "Yunkai": [
+    {
+      "event": "Daenerys plans to attack Yunkai",
+      "participants": ["Daenerys Targaryen", "Barristan Selmy", "Jorah Mormont", "Grey Worm"]
+    },
+    {
+      "event": "Daenerys meets with Razdal mo Eraz",
+      "participants": ["Daenerys Targaryen", "Razdal mo Eraz", "Missandei", "Drogon"]
+    }
+  ],
+  "Blackwater Bay": [
+    {
+      "event": "Melisandre and Gendry travel by ship",
+      "participants": ["Melisandre", "Gendry"]
+    }
+  ],
+  "At the hollow hill": [
+    {
+      "event": "Arya is captured by Sandor Clegane",
+      "participants": ["Arya Stark", "Sandor Clegane"]
+    }
+  ],
+  "En route to the Twins": [
+    {
+      "event": "Robb Stark's army makes camp",
+      "participants": ["Robb Stark", "Catelyn Stark", "Edmure Tully", "Talisa Stark"]
+    },
+    {
+      "event": "Talisa reveals her pregnancy",
+      "participants": ["Robb Stark", "Talisa Stark"]
+    }
+  ],
+  "At Harrenhal": [
+    {
+      "event": "Jaime speaks with Brienne before leaving",
+      "participants": ["Jaime Lannister", "Brienne of Tarth"]
+    },
+    {
+      "event": "Jaime departs Harrenhal",
+      "participants": ["Jaime Lannister", "Qyburn", "Roose Bolton", "Locke", "Steelshanks"]
+    },
+    {
+      "event": "Brienne is thrown in the bear pit",
+      "participants": ["Brienne of Tarth", "Jaime Lannister", "Locke", "Steelshanks"]
+    }
+  ],
+  "In King's Landing": [
+    {
+      "event": "Sansa and Tyrion discuss their impending marriage",
+      "participants": ["Sansa Stark", "Tyrion Lannister", "Margaery Tyrell", "Bronn", "Shae"]
+    },
+    {
+      "event": "Tywin confronts Joffrey",
+      "participants": ["Tywin Lannister", "Joffrey Baratheon"]
+    }
+  ]
+}

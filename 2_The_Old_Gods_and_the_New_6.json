@@ -1,0 +1,74 @@
+{
+  "Winterfell": [
+    {
+      "event": "Theon captures Winterfell",
+      "participants": ["Theon Greyjoy", "Bran Stark", "Maester Luwin", "Dagmer"]
+    },
+    {
+      "event": "Ser Rodrik's execution",
+      "participants": ["Theon Greyjoy", "Rodrik Cassel", "Dagmer"]
+    },
+    {
+      "event": "Osha helps Bran and Rickon escape",
+      "participants": ["Osha", "Bran Stark", "Rickon Stark", "Hodor", "Summer", "Shaggydog"]
+    }
+  ],
+  "Westerlands": [
+    {
+      "event": "Robb learns of Winterfell's fall",
+      "participants": ["Robb Stark", "Talisa Maegyr", "Catelyn Stark", "Brienne of Tarth", "Roose Bolton"]
+    },
+    {
+      "event": "Roose suggests using Ramsay Snow",
+      "participants": ["Robb Stark", "Roose Bolton"]
+    }
+  ],
+  "Harrenhal": [
+    {
+      "event": "Tywin discovers Arya can read",
+      "participants": ["Tywin Lannister", "Arya Stark", "Amory Lorch"]
+    },
+    {
+      "event": "Littlefinger visits Tywin",
+      "participants": ["Tywin Lannister", "Petyr Baelish", "Arya Stark"]
+    },
+    {
+      "event": "Amory Lorch is poisoned",
+      "participants": ["Jaqen H'ghar", "Amory Lorch"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Myrcella's departure for Dorne",
+      "participants": ["Joffrey Baratheon", "Cersei Lannister", "Tyrion Lannister", "Myrcella Baratheon", "Sansa Stark", "Tommen Baratheon"]
+    },
+    {
+      "event": "Bread riots begin",
+      "participants": ["Joffrey Baratheon", "Cersei Lannister", "Tyrion Lannister", "Sansa Stark"]
+    },
+    {
+      "event": "The Hound saves Sansa",
+      "participants": ["Sandor Clegane", "Sansa Stark"]
+    },
+    {
+      "event": "Tyrion slaps Joffrey",
+      "participants": ["Tyrion Lannister", "Joffrey Baratheon"]
+    }
+  ],
+  "Beyond the Wall": [
+    {
+      "event": "Jon captures Ygritte",
+      "participants": ["Jon Snow", "Ygritte", "Qhorin Halfhand"]
+    }
+  ],
+  "Qarth": [
+    {
+      "event": "Daenerys negotiates with Spice King",
+      "participants": ["Daenerys Targaryen", "Spice King", "Xaro Xhoan Daxos"]
+    },
+    {
+      "event": "Dragons are stolen",
+      "participants": ["Daenerys Targaryen", "Irri", "Xaro Xhoan Daxos"]
+    }
+  ]
+}

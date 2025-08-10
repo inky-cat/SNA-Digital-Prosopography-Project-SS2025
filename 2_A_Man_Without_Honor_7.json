@@ -1,0 +1,86 @@
+{
+  "Winterfell": [
+    {
+      "event": "Theon discovers Bran and Rickon have escaped",
+      "participants": ["Theon Greyjoy", "Black Lorren", "Dagmer"]
+    },
+    {
+      "event": "Theon hunts for the Stark boys",
+      "participants": ["Theon Greyjoy", "Dagmer", "Maester Luwin"]
+    },
+    {
+      "event": "Theon displays burned bodies",
+      "participants": ["Theon Greyjoy", "Maester Luwin"]
+    }
+  ],
+  "Harrenhal": [
+    {
+      "event": "Tywin discusses Amory Lorch's death",
+      "participants": ["Tywin Lannister", "Gregor Clegane"]
+    },
+    {
+      "event": "Tywin suspects Arya's highborn status",
+      "participants": ["Tywin Lannister", "Arya Stark"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Sansa thanks The Hound",
+      "participants": ["Sansa Stark", "Sandor Clegane"]
+    },
+    {
+      "event": "Sansa gets her first period",
+      "participants": ["Sansa Stark", "Shae", "Cersei Lannister"]
+    },
+    {
+      "event": "Cersei and Tyrion share a moment",
+      "participants": ["Cersei Lannister", "Tyrion Lannister"]
+    }
+  ],
+  "Westerlands": [
+    {
+      "event": "Jaime kills Alton Lannister",
+      "participants": ["Jaime Lannister", "Alton Lannister"]
+    },
+    {
+      "event": "Jaime escapes and is recaptured",
+      "participants": ["Jaime Lannister", "Torrhen Karstark", "Rickard Karstark"]
+    },
+    {
+      "event": "Catelyn confronts Jaime",
+      "participants": ["Catelyn Stark", "Jaime Lannister", "Brienne of Tarth"]
+    },
+    {
+      "event": "Robb and Talisa plan to visit the Crag",
+      "participants": ["Robb Stark", "Talisa Maegyr"]
+    }
+  ],
+  "Beyond the Wall": [
+    {
+      "event": "Jon travels with Ygritte",
+      "participants": ["Jon Snow", "Ygritte"]
+    },
+    {
+      "event": "Ygritte escapes and ambushes Jon",
+      "participants": ["Jon Snow", "Ygritte"]
+    }
+  ],
+  "Qarth": [
+    {
+      "event": "Daenerys searches for her dragons",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont"]
+    },
+    {
+      "event": "Quaithe warns Jorah",
+      "participants": ["Quaithe", "Jorah Mormont"]
+    },
+    {
+      "event": "Pyat Pree reveals the theft",
+      "participants": ["Daenerys Targaryen", "Pyat Pree", "Xaro Xhoan Daxos", "Kovarro"]
+    },
+    {
+      "event": "The Thirteen are murdered",
+      "participants": ["Pyat Pree", "Xaro Xhoan Daxos"]
+    }
+  ]
+}

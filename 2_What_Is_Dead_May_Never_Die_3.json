@@ -1,0 +1,58 @@
+{
+  "Craster's Keep": [
+    {
+      "event": "Jon punished for spying on Craster",
+      "participants": ["Jon Snow", "Craster", "Jeor Mormont"]
+    },
+    {
+      "event": "Sam gives Gilly his mother's thimble",
+      "participants": ["Samwell Tarly", "Gilly"]
+    }
+  ],
+  "Winterfell": [
+    {
+      "event": "Bran's wolf dreams intensify",
+      "participants": ["Bran Stark", "Hodor", "Maester Luwin"]
+    }
+  ],
+  "Stormlands (Renly's Camp)": [
+    {
+      "event": "Catelyn meets Renly's court",
+      "participants": ["Catelyn Stark", "Renly Baratheon", "Brienne of Tarth", "Loras Tyrell", "Margaery Tyrell"]
+    },
+    {
+      "event": "Renly's marital struggles",
+      "participants": ["Renly Baratheon", "Loras Tyrell", "Margaery Tyrell"]
+    }
+  ],
+  "Iron Islands": [
+    {
+      "event": "Balon's war council",
+      "participants": ["Theon Greyjoy", "Balon Greyjoy", "Yara Greyjoy"]
+    },
+    {
+      "event": "Theon's baptism",
+      "participants": ["Theon Greyjoy", "Drowned Priest"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Shae becomes Sansa's handmaiden",
+      "participants": ["Shae", "Tyrion Lannister", "Sansa Stark", "Cersei Lannister", "Myrcella Baratheon", "Tommen Baratheon"]
+    },
+    {
+      "event": "Tyrion's loyalty test",
+      "participants": ["Tyrion Lannister", "Pycelle", "Petyr Baelish", "Varys", "Bronn"]
+    }
+  ],
+  "Riverlands": [
+    {
+      "event": "Arya's insomnia",
+      "participants": ["Arya Stark", "Yoren"]
+    },
+    {
+      "event": "Lannister attack on recruits",
+      "participants": ["Arya Stark", "Gendry", "Hot Pie", "Jaqen H'ghar", "Lommy Greenhands", "Ser Amory Lorch", "Polliver"]
+    }
+  ]
+}

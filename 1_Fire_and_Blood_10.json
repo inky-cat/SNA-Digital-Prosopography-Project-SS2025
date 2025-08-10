@@ -1,0 +1,82 @@
+{
+  "King's Landing": [
+    {
+      "event": "Aftermath of Ned's execution",
+      "participants": ["Sansa Stark", "Joffrey Baratheon", "Sandor Clegane", "Ilyn Payne"]
+    },
+    {
+      "event": "Yoren disguises Arya",
+      "participants": ["Arya Stark", "Yoren"]
+    },
+    {
+      "event": "Joffrey punishes Marillion",
+      "participants": ["Joffrey Baratheon", "Marillion"]
+    },
+    {
+      "event": "Cersei learns of Jaime's capture",
+      "participants": ["Cersei Lannister", "Lancel Lannister"]
+    },
+    {
+      "event": "Littlefinger and Varys' power play",
+      "participants": ["Petyr Baelish", "Varys"]
+    }
+  ],
+  "Winterfell": [
+    {
+      "event": "Bran and Rickon's crypt dream",
+      "participants": ["Bran Stark", "Rickon Stark", "Osha"]
+    },
+    {
+      "event": "Luwin delivers Ned's death news",
+      "participants": ["Maester Luwin", "Bran Stark", "Rickon Stark"]
+    }
+  ],
+  "Riverlands (Stark Camp)": [
+    {
+      "event": "Robb declared King in the North",
+      "participants": ["Robb Stark", "Catelyn Stark", "Greatjon Umber"]
+    },
+    {
+      "event": "Catelyn confronts Jaime",
+      "participants": ["Catelyn Stark", "Jaime Lannister"]
+    }
+  ],
+  "Lannister Camp": [
+    {
+      "event": "Tywin's war council",
+      "participants": ["Tywin Lannister", "Tyrion Lannister", "Kevan Lannister"]
+    },
+    {
+      "event": "Tyrion prepares for King's Landing",
+      "participants": ["Tyrion Lannister", "Shae"]
+    }
+  ],
+  "The Wall": [
+    {
+      "event": "Jon's attempted desertion",
+      "participants": ["Jon Snow", "Samwell Tarly", "Grenn", "Pyp"]
+    },
+    {
+      "event": "Mormont announces Great Ranging",
+      "participants": ["Jeor Mormont", "Jon Snow"]
+    }
+  ],
+  "Dothraki Sea": [
+    {
+      "event": "Daenerys loses Rhaego",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont", "Mirri Maz Duur"]
+    },
+    {
+      "event": "Daenerys mercy-kills Drogo",
+      "participants": ["Daenerys Targaryen", "Khal Drogo"]
+    },
+    {
+      "event": "Dragon hatching ritual",
+      "participants": ["Daenerys Targaryen", "Mirri Maz Duur", "Jorah Mormont"]
+    },
+    {
+      "event": "Birth of dragons",
+      "participants": ["Daenerys Targaryen", "Drogon", "Rhaegal", "Viserion"]
+    }
+  ]
+}

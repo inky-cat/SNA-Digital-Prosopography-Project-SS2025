@@ -1,0 +1,70 @@
+{
+  "Riverlands": [
+    {
+      "event": "Arya hides from Gold Cloaks",
+      "participants": ["Arya Stark", "Yoren", "Gendry", "Jaqen H'ghar", "Rorge", "Biter"]
+    },
+    {
+      "event": "Arya reveals identity to Gendry",
+      "participants": ["Arya Stark", "Gendry"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Varys discovers Shae",
+      "participants": ["Varys", "Tyrion Lannister", "Shae"]
+    },
+    {
+      "event": "Small Council rejects Robb's terms",
+      "participants": ["Cersei Lannister", "Tyrion Lannister", "Petyr Baelish", "Varys", "Pycelle", "Alton Lannister"]
+    },
+    {
+      "event": "Petyr threatens Ros",
+      "participants": ["Petyr Baelish", "Ros"]
+    },
+    {
+      "event": "Tyrion exiles Janos Slynt",
+      "participants": ["Tyrion Lannister", "Janos Slynt", "Bronn"]
+    },
+    {
+      "event": "Cersei confronts Tyrion",
+      "participants": ["Cersei Lannister", "Tyrion Lannister"]
+    }
+  ],
+  "Dragonstone": [
+    {
+      "event": "Davos recruits Salladhor Saan",
+      "participants": ["Davos Seaworth", "Salladhor Saan", "Matthos Seaworth"]
+    },
+    {
+      "event": "Melisandre seduces Stannis",
+      "participants": ["Melisandre", "Stannis Baratheon"]
+    }
+  ],
+  "Iron Islands": [
+    {
+      "event": "Theon returns to Pyke",
+      "participants": ["Theon Greyjoy", "Balon Greyjoy", "Yara Greyjoy"]
+    },
+    {
+      "event": "Balon rejects Robb's alliance",
+      "participants": ["Theon Greyjoy", "Balon Greyjoy"]
+    }
+  ],
+  "Red Waste": [
+    {
+      "event": "Rakharo's death discovered",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont", "Irri"]
+    }
+  ],
+  "Craster's Keep": [
+    {
+      "event": "Sam meets Gilly",
+      "participants": ["Samwell Tarly", "Gilly", "Ghost"]
+    },
+    {
+      "event": "Jon discovers Craster's secret",
+      "participants": ["Jon Snow", "Craster"]
+    }
+  ]
+}

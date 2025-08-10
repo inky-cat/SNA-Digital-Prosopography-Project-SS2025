@@ -1,0 +1,84 @@
+{
+  "Stormlands": [
+    {
+      "event": "Renly Baratheon is assassinated by the shadow",
+      "participants": ["Renly Baratheon", "Brienne of Tarth", "Catelyn Stark"]
+    },
+    {
+      "event": "Brienne swears fealty to Catelyn",
+      "participants": ["Brienne of Tarth", "Catelyn Stark"]
+    },
+    {
+      "event": "Davos convinces Stannis to leave Melisandre behind",
+      "participants": ["Davos Seaworth", "Stannis Baratheon"]
+    },
+    {
+      "event": "Tyrell forces flee to Highgarden",
+      "participants": ["Margaery Tyrell", "Loras Tyrell", "Petyr Baelish"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Tyrion informs Cersei of Renly's death",
+      "participants": ["Tyrion Lannister", "Cersei Lannister"]
+    },
+    {
+      "event": "Tyrion discovers the Wildfire plot",
+      "participants": ["Tyrion Lannister", "Bronn", "Wisdom Hallyne"]
+    },
+    {
+      "event": "Street protest against Tyrion",
+      "participants": ["Tyrion Lannister", "Bronn"]
+    }
+  ],
+  "Lordsport": [
+    {
+      "event": "Theon plans to raid Torrhen's Square",
+      "participants": ["Theon Greyjoy", "Dagmer"]
+    }
+  ],
+  "Winterfell": [
+    {
+      "event": "Bran discusses his dreams with Osha",
+      "participants": ["Bran Stark", "Osha"]
+    }
+  ],
+  "Harrenhal": [
+    {
+      "event": "Tywin questions Arya about Robb Stark",
+      "participants": ["Tywin Lannister", "Arya Stark"]
+    },
+    {
+      "event": "Jaqen H'ghar offers Arya three deaths",
+      "participants": ["Arya Stark", "Jaqen H'ghar"]
+    },
+    {
+      "event": "The Tickler is killed",
+      "participants": ["Jaqen H'ghar", "The Tickler"]
+    }
+  ],
+  "Fist of the First Men": [
+    {
+      "event": "Qhorin suggests neutralizing Mance's lookouts",
+      "participants": ["Jeor Mormont", "Qhorin Halfhand", "Jon Snow", "Samwell Tarly"]
+    }
+  ],
+  "Qarth": [
+    {
+      "event": "Daenerys teaches dragons to breathe fire",
+      "participants": ["Daenerys Targaryen", "Drogon", "Viserion", "Rhaegal"]
+    },
+    {
+      "event": "Xaro hosts a gathering for Daenerys",
+      "participants": ["Daenerys Targaryen", "Xaro Xhoan Daxos", "Pyat Pree", "Jorah Mormont"]
+    },
+    {
+      "event": "Quaithe warns Jorah",
+      "participants": ["Quaithe", "Jorah Mormont"]
+    },
+    {
+      "event": "Xaro proposes marriage to Daenerys",
+      "participants": ["Xaro Xhoan Daxos", "Daenerys Targaryen", "Jorah Mormont"]
+    }
+  ]
+}

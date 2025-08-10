@@ -1,0 +1,74 @@
+{
+  "Craster's Keep": [
+    {
+      "event": "Night's Watch arrives at Craster's",
+      "participants": ["Jon Snow", "Jeor Mormont", "Craster", "Samwell Tarly", "Eddison Tollett", "Grenn"]
+    },
+    {
+      "event": "Jon confronts Craster",
+      "participants": ["Jon Snow", "Craster", "Jeor Mormont"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Joffrey's nameday tournament",
+      "participants": ["Joffrey Baratheon", "Sansa Stark", "Sandor Clegane", "Dontos Hollard"]
+    },
+    {
+      "event": "Tyrion arrives as Hand",
+      "participants": ["Tyrion Lannister", "Cersei Lannister", "Tommen Baratheon", "Myrcella Baratheon"]
+    },
+    {
+      "event": "Small Council meeting",
+      "participants": ["Tyrion Lannister", "Cersei Lannister", "Petyr Baelish", "Varys"]
+    },
+    {
+      "event": "Cersei threatens Littlefinger",
+      "participants": ["Cersei Lannister", "Petyr Baelish"]
+    },
+    {
+      "event": "Bastard massacre",
+      "participants": ["Janos Slynt", "Ros", "Tobho Mott"]
+    }
+  ],
+  "Winterfell": [
+    {
+      "event": "Bran's governance",
+      "participants": ["Bran Stark", "Maester Luwin"]
+    },
+    {
+      "event": "Bran's wolf dream",
+      "participants": ["Bran Stark", "Osha", "Hodor"]
+    }
+  ],
+  "Dragonstone": [
+    {
+      "event": "Burning of the Seven",
+      "participants": ["Stannis Baratheon", "Melisandre", "Davos Seaworth", "Maester Cressen"]
+    },
+    {
+      "event": "Cressen's poisoning attempt",
+      "participants": ["Maester Cressen", "Melisandre", "Davos Seaworth"]
+    }
+  ],
+  "Riverlands": [
+    {
+      "event": "Robb interrogates Jaime",
+      "participants": ["Robb Stark", "Jaime Lannister", "Grey Wind"]
+    },
+    {
+      "event": "War council",
+      "participants": ["Robb Stark", "Catelyn Stark", "Theon Greyjoy"]
+    }
+  ],
+  "Red Waste": [
+    {
+      "event": "Daenerys leads khalasar",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont"]
+    },
+    {
+      "event": "Scouting parties sent",
+      "participants": ["Daenerys Targaryen"]
+    }
+  ]
+}

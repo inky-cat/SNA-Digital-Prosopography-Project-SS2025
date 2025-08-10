@@ -1,0 +1,64 @@
+{
+  "Beyond the Wall": [
+    {
+      "event": "Jon learns about wildling society from Mance",
+      "participants": ["Jon Snow", "Mance Rayder", "Ygritte", "Orell"]
+    },
+    {
+      "event": "Night's Watch survivors march south",
+      "participants": ["Jeor Mormont", "Samwell Tarly", "Grenn", "Eddison Tollett", "Rast"]
+    }
+  ],
+  "The North": [
+    {
+      "event": "Bran has prophetic dreams",
+      "participants": ["Bran Stark", "Hodor"]
+    },
+    {
+      "event": "Bran meets Jojen and Meera Reed",
+      "participants": ["Bran Stark", "Jojen Reed", "Meera Reed", "Osha", "Rickon Stark"]
+    }
+  ],
+  "The Dreadfort": [
+    {
+      "event": "Theon is tortured",
+      "participants": ["Theon Greyjoy", "Unknown torturers"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Joffrey and Cersei discuss Margaery",
+      "participants": ["Joffrey Baratheon", "Cersei Lannister"]
+    },
+    {
+      "event": "Sansa warns Olenna about Joffrey",
+      "participants": ["Sansa Stark", "Olenna Tyrell", "Margaery Tyrell", "Loras Tyrell"]
+    },
+    {
+      "event": "Margaery bonds with Joffrey",
+      "participants": ["Margaery Tyrell", "Joffrey Baratheon"]
+    },
+    {
+      "event": "Tyrion and Shae discuss Littlefinger",
+      "participants": ["Tyrion Lannister", "Shae"]
+    }
+  ],
+  "Riverlands": [
+    {
+      "event": "Robb receives bad news at Harrenhal",
+      "participants": ["Robb Stark", "Talisa Stark", "Catelyn Stark", "Roose Bolton", "Rickard Karstark"]
+    },
+    {
+      "event": "Catelyn makes prayer wheels",
+      "participants": ["Catelyn Stark", "Talisa Stark"]
+    },
+    {
+      "event": "Arya captured by Brotherhood Without Banners",
+      "participants": ["Arya Stark", "Gendry", "Hot Pie", "Thoros of Myr", "Sandor Clegane"]
+    },
+    {
+      "event": "Brienne and Jaime fight and are captured",
+      "participants": ["Brienne of Tarth", "Jaime Lannister", "Locke"]
+    }
+  ]
+}

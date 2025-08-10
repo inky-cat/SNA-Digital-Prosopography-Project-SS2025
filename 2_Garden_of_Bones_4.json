@@ -1,0 +1,84 @@
+{
+  "Oxcross": [
+    {
+      "event": "Battle of Oxcross",
+      "participants": ["Robb Stark", "Grey Wind", "Roose Bolton", "Rennick", "Lannister guardsman"]
+    },
+    {
+      "event": "Robb and Talisa treat a wounded soldier",
+      "participants": ["Robb Stark", "Talisa Maegyr", "Lannister soldier"]
+    },
+    {
+      "event": "Roose Bolton argues for executing prisoners",
+      "participants": ["Robb Stark", "Roose Bolton"]
+    }
+  ],
+  "Harrenhal": [
+    {
+      "event": "Arya, Gendry, and Hot Pie arrive at Harrenhal",
+      "participants": ["Arya Stark", "Gendry", "Hot Pie", "Amory Lorch", "Gregor Clegane", "The Tickler"]
+    },
+    {
+      "event": "Tywin Lannister stops the tortures",
+      "participants": ["Tywin Lannister", "Arya Stark", "Gendry", "Gregor Clegane"]
+    },
+    {
+      "event": "Tywin appoints Arya as cupbearer",
+      "participants": ["Tywin Lannister", "Arya Stark"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Joffrey threatens Sansa with a crossbow",
+      "participants": ["Joffrey Baratheon", "Sansa Stark", "Cersei Lannister", "Lancel Lannister"]
+    },
+    {
+      "event": "Meryn Trant beats Sansa",
+      "participants": ["Joffrey Baratheon", "Sansa Stark", "Meryn Trant", "Sandor Clegane", "Tyrion Lannister"]
+    },
+    {
+      "event": "Tyrion confronts Joffrey",
+      "participants": ["Tyrion Lannister", "Joffrey Baratheon", "Sansa Stark", "Bronn"]
+    },
+    {
+      "event": "Joffrey torments Ros and Daisy",
+      "participants": ["Joffrey Baratheon", "Ros", "Daisy"]
+    },
+    {
+      "event": "Tyrion blackmails Lancel",
+      "participants": ["Tyrion Lannister", "Lancel Lannister"]
+    }
+  ],
+  "Stormlands": [
+    {
+      "event": "Littlefinger negotiates with Renly and Margaery",
+      "participants": ["Petyr Baelish", "Renly Baratheon", "Margaery Tyrell", "Brienne of Tarth", "Loras Tyrell"]
+    },
+    {
+      "event": "Littlefinger delivers Ned Stark's bones to Catelyn",
+      "participants": ["Petyr Baelish", "Catelyn Stark"]
+    },
+    {
+      "event": "Stannis and Renly parley",
+      "participants": ["Stannis Baratheon", "Renly Baratheon", "Melisandre", "Davos Seaworth", "Catelyn Stark"]
+    },
+    {
+      "event": "Melisandre gives birth to a shadow",
+      "participants": ["Melisandre", "Davos Seaworth"]
+    }
+  ],
+  "Qarth": [
+    {
+      "event": "Daenerys arrives at Qarth",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont", "Kovarro", "Xaro Xhoan Daxos", "Spice King"]
+    },
+    {
+      "event": "The Thirteen initially refuse entry",
+      "participants": ["Daenerys Targaryen", "Spice King", "Xaro Xhoan Daxos", "Jorah Mormont"]
+    },
+    {
+      "event": "Xaro vouches for Daenerys",
+      "participants": ["Daenerys Targaryen", "Xaro Xhoan Daxos", "Jorah Mormont"]
+    }
+  ]
+}

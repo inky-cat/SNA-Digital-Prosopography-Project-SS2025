@@ -1,0 +1,52 @@
+{
+  "Beyond the Wall": [
+    {
+      "event": "Sam encounters White Walkers and is saved by Ghost",
+      "participants": ["Samwell Tarly", "Ghost", "Jeor Mormont", "Wight"]
+    },
+    {
+      "event": "Jon meets Mance Rayder",
+      "participants": ["Jon Snow", "Mance Rayder", "Ygritte", "Tormund Giantsbane", "Lord of Bones"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Tywin disinherits Tyrion",
+      "participants": ["Tywin Lannister", "Tyrion Lannister", "Bronn"]
+    },
+    {
+      "event": "Margaery charms Flea Bottom",
+      "participants": ["Margaery Tyrell", "Joffrey Baratheon", "Cersei Lannister", "Loras Tyrell"]
+    },
+    {
+      "event": "Littlefinger plots with Sansa",
+      "participants": ["Petyr Baelish", "Sansa Stark", "Shae", "Ros"]
+    }
+  ],
+  "Dragonstone": [
+    {
+      "event": "Davos confronts Melisandre",
+      "participants": ["Davos Seaworth", "Melisandre", "Stannis Baratheon"]
+    }
+  ],
+  "Harrenhal": [
+    {
+      "event": "Robb takes Harrenhal",
+      "participants": ["Robb Stark", "Qyburn", "Northern soldiers"]
+    }
+  ],
+  "Astapor": [
+    {
+      "event": "Daenerys arrives in Astapor",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont", "Drogon", "Viserion", "Rhaegal"]
+    },
+    {
+      "event": "Tour of Unsullied barracks",
+      "participants": ["Daenerys Targaryen", "Kraznys mo Nakloz", "Missandei", "Unsullied"]
+    },
+    {
+      "event": "Barristan saves Daenerys from manticore",
+      "participants": ["Daenerys Targaryen", "Barristan Selmy", "Jorah Mormont", "Warlock assassin"]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "Beyond the Wall": [
+    {
+      "event": "Night's Watch rangers investigate wildling reports",
+      "participants": ["Ser Waymar Royce", "Will", "Gared"]
+    },
+    {
+      "event": "Discovery of mutilated wildling bodies",
+      "participants": ["Will", "Ser Waymar Royce", "Gared"]
+    },
+    {
+      "event": "White Walker attack",
+      "participants": ["Ser Waymar Royce", "Gared", "Will", "White Walker", "Wight wildling girl"]
+    }
+  ],
+  "Pentos": [
+    {
+      "event": "Viserys prepares Daenerys for marriage",
+      "participants": ["Viserys Targaryen", "Daenerys Targaryen", "Magister Illyrio Mopatis"]
+    },
+    {
+      "event": "Khal Drogo's arrival",
+      "participants": ["Khal Drogo", "Viserys Targaryen", "Daenerys Targaryen", "Illyrio Mopatis"]
+    },
+    {
+      "event": "Daenerys and Drogo's wedding",
+      "participants": ["Daenerys Targaryen", "Khal Drogo", "Viserys Targaryen", "Jorah Mormont", "Illyrio Mopatis"]
+    },
+    {
+      "event": "Wedding night",
+      "participants": ["Daenerys Targaryen", "Khal Drogo"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Death of Jon Arryn",
+      "participants": ["Cersei Lannister", "Jaime Lannister"]
+    },
+    {
+      "event": "Cersei and Jaime's conversation",
+      "participants": ["Cersei Lannister", "Jaime Lannister"]
+    }
+  ],
+  "The North / Winterfell": [
+    {
+      "event": "Execution of Will (Night's Watch deserter)",
+      "participants": ["Eddard Stark", "Robb Stark", "Jon Snow", "Bran Stark", "Theon Greyjoy", "Rodrik Cassel", "Jory Cassel", "Will"]
+    },
+    {
+      "event": "Discovery of direwolf pups",
+      "participants": ["Eddard Stark", "Robb Stark", "Jon Snow", "Bran Stark", "Theon Greyjoy"]
+    },
+    {
+      "event": "Royal party arrival",
+      "participants": ["Robert Baratheon", "Cersei Lannister", "Joffrey Baratheon", "Tyrion Lannister", "Jaime Lannister", "Eddard Stark", "Catelyn Stark", "Sansa Stark", "Arya Stark", "Bran Stark", "Rickon Stark"]
+    },
+    {
+      "event": "Feast at Winterfell",
+      "participants": ["Robert Baratheon", "Eddard Stark", "Cersei Lannister", "Jaime Lannister", "Tyrion Lannister", "Jon Snow", "Benjen Stark"]
+    },
+    {
+      "event": "Bran spies on Cersei and Jaime",
+      "participants": ["Bran Stark", "Cersei Lannister", "Jaime Lannister"]
+    },
+    {
+      "event": "Bran's fall from the tower",
+      "participants": ["Bran Stark", "Jaime Lannister"]
+    }
+  ]
+}

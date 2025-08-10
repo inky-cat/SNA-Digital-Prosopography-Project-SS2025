@@ -1,0 +1,86 @@
+{
+  "At the Twins": [
+    {
+      "event": "Massacre of the Stark army camp",
+      "participants": ["Roose Bolton", "Frey soldiers"]
+    },
+    {
+      "event": "Arya and the Hound witness Robb's desecrated corpse",
+      "participants": ["Arya Stark", "Sandor Clegane", "Frey soldiers"]
+    },
+    {
+      "event": "Walder Frey and Roose Bolton discuss their victory",
+      "participants": ["Walder Frey", "Roose Bolton"]
+    }
+  ],
+  "At the Dreadfort": [
+    {
+      "event": "Ramsay renames Theon as 'Reek'",
+      "participants": ["Ramsay Snow", "Theon Greyjoy"]
+    }
+  ],
+  "On the Iron Islands": [
+    {
+      "event": "Yara plans to rescue Theon",
+      "participants": ["Yara Greyjoy", "Balon Greyjoy"]
+    }
+  ],
+  "In the Riverlands": [
+    {
+      "event": "Arya kills Frey soldiers",
+      "participants": ["Arya Stark", "Sandor Clegane", "Frey soldiers"]
+    }
+  ],
+  "In King's Landing": [
+    {
+      "event": "Tyrion and Sansa walk in the gardens",
+      "participants": ["Tyrion Lannister", "Sansa Stark", "Podrick Payne"]
+    },
+    {
+      "event": "Small Council learns of the Red Wedding",
+      "participants": ["Tyrion Lannister", "Tywin Lannister", "Joffrey Baratheon", "Cersei Lannister", "Varys", "Pycelle"]
+    },
+    {
+      "event": "Tywin and Tyrion discuss the Red Wedding",
+      "participants": ["Tywin Lannister", "Tyrion Lannister"]
+    },
+    {
+      "event": "Varys warns Shae to leave",
+      "participants": ["Varys", "Shae"]
+    },
+    {
+      "event": "Jaime returns to King's Landing",
+      "participants": ["Jaime Lannister", "Cersei Lannister", "Brienne of Tarth", "Qyburn"]
+    }
+  ],
+  "On Dragonstone": [
+    {
+      "event": "Davos frees Gendry",
+      "participants": ["Davos Seaworth", "Gendry", "Stannis Baratheon", "Melisandre", "Shireen Baratheon"]
+    }
+  ],
+  "At the Wall": [
+    {
+      "event": "Bran's group meets Sam at the Nightfort",
+      "participants": ["Bran Stark", "Samwell Tarly", "Gilly", "Meera Reed", "Jojen Reed", "Hodor"]
+    },
+    {
+      "event": "Sam and Gilly arrive at Castle Black",
+      "participants": ["Samwell Tarly", "Gilly", "Maester Aemon"]
+    },
+    {
+      "event": "Ygritte shoots Jon",
+      "participants": ["Jon Snow", "Ygritte"]
+    },
+    {
+      "event": "Jon returns to Castle Black",
+      "participants": ["Jon Snow", "Samwell Tarly", "Pypar"]
+    }
+  ],
+  "In Yunkai": [
+    {
+      "event": "Freed slaves hail Daenerys as 'Mhysa'",
+      "participants": ["Daenerys Targaryen", "Missandei", "Grey Worm", "Freed slaves"]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "Lannister Camp (Riverlands)": [
+    {
+      "event": "Tywin mobilizes army against Riverlands",
+      "participants": ["Tywin Lannister", "Jaime Lannister"]
+    }
+  ],
+  "Winterfell": [
+    {
+      "event": "Theon confronts wildling prisoner",
+      "participants": ["Theon Greyjoy", "Osha", "Maester Luwin"]
+    }
+  ],
+  "The Wall": [
+    {
+      "event": "Benjen's horse returns without him",
+      "participants": ["Jon Snow", "Samwell Tarly"]
+    },
+    {
+      "event": "Jon and Sam take Night's Watch oaths",
+      "participants": ["Jon Snow", "Samwell Tarly", "Jeor Mormont", "Maester Aemon"]
+    }
+  ],
+  "Vaes Dothrak": [
+    {
+      "event": "Drogo vows to invade Westeros",
+      "participants": ["Daenerys Targaryen", "Khal Drogo", "Jorah Mormont"]
+    },
+    {
+      "event": "Assassination attempt on Daenerys",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont", "Rakharo"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Ned confronts Cersei about incest",
+      "participants": ["Eddard Stark", "Cersei Lannister"]
+    },
+    {
+      "event": "Robert's fatal hunting injury",
+      "participants": ["Robert Baratheon", "Eddard Stark", "Renly Baratheon"]
+    },
+    {
+      "event": "Littlefinger's betrayal at throne room",
+      "participants": ["Eddard Stark", "Petyr Baelish", "Joffrey Baratheon", "Janos Slynt"]
+    }
+  ],
+  "Red Keep": [
+    {
+      "event": "Littlefinger's lesson to prostitutes",
+      "participants": ["Petyr Baelish", "Ros"]
+    },
+    {
+      "event": "Ned sends letter to Stannis",
+      "participants": ["Eddard Stark", "Varys"]
+    }
+  ]
+}

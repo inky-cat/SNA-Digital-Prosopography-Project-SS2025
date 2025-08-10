@@ -1,0 +1,72 @@
+{
+  "Beyond the Wall": [
+    {
+      "event": "Jon Snow meets the Lord of Bones",
+      "participants": ["Jon Snow", "Ygritte", "Rattleshirt", "Qhorin Halfhand"]
+    },
+    {
+      "event": "Discovery of dragonglass cache",
+      "participants": ["Samwell Tarly", "Grenn", "Eddison Tollett"]
+    }
+  ],
+  "Qarth": [
+    {
+      "event": "Jorah advises Daenerys to flee",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont"]
+    },
+    {
+      "event": "Daenerys prepares to enter House of the Undying",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont"]
+    }
+  ],
+  "Winterfell": [
+    {
+      "event": "Yara Greyjoy's warning to Theon",
+      "participants": ["Theon Greyjoy", "Yara Greyjoy", "Dagmer"]
+    },
+    {
+      "event": "Luwin discovers Bran and Rickon are alive",
+      "participants": ["Maester Luwin", "Osha", "Bran Stark"]
+    }
+  ],
+  "Blackwater Bay": [
+    {
+      "event": "Stannis offers Davos the Hand position",
+      "participants": ["Stannis Baratheon", "Davos Seaworth"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Tyrion prepares wildfire defense",
+      "participants": ["Tyrion Lannister", "Bronn", "Varys"]
+    },
+    {
+      "event": "Cersei captures Ros",
+      "participants": ["Cersei Lannister", "Ros", "Tyrion Lannister"]
+    }
+  ],
+  "Harrenhal": [
+    {
+      "event": "Tywin decides to march west",
+      "participants": ["Tywin Lannister", "Kevan Lannister"]
+    },
+    {
+      "event": "Arya forces Jaqen to help escape",
+      "participants": ["Arya Stark", "Jaqen H'ghar", "Hot Pie", "Gendry"]
+    }
+  ],
+  "Westerlands": [
+    {
+      "event": "Robb discovers Catelyn freed Jaime",
+      "participants": ["Robb Stark", "Catelyn Stark"]
+    },
+    {
+      "event": "Brienne escorts Jaime south",
+      "participants": ["Brienne of Tarth", "Jaime Lannister"]
+    },
+    {
+      "event": "Robb breaks his betrothal with Talisa",
+      "participants": ["Robb Stark", "Talisa Maegyr"]
+    }
+  ]
+}

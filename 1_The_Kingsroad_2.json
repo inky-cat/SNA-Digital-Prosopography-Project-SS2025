@@ -1,0 +1,86 @@
+{
+  "The Dothraki Sea": [
+    {
+      "event": "Khalasar departs Pentos",
+      "participants": ["Khal Drogo", "Viserys Targaryen", "Daenerys Targaryen", "Jorah Mormont"]
+    },
+    {
+      "event": "Daenerys struggles as khaleesi",
+      "participants": ["Daenerys Targaryen", "Khal Drogo", "Jorah Mormont"]
+    },
+    {
+      "event": "Drogo's violent encounter with Daenerys",
+      "participants": ["Khal Drogo", "Daenerys Targaryen"]
+    },
+    {
+      "event": "Dragon egg legends discussion",
+      "participants": ["Daenerys Targaryen", "Doreah", "Irri", "Jhiqui"]
+    },
+    {
+      "event": "Doreah advises Daenerys on relationships",
+      "participants": ["Daenerys Targaryen", "Doreah"]
+    },
+    {
+      "event": "Daenerys takes advice into action",
+      "participants": ["Daenerys Targaryen", "Khal Drogo"]
+    }
+  ],
+  "Winterfell": [
+    {
+      "event": "Bran's injury and recovery",
+      "participants": ["Bran Stark", "Catelyn Stark", "Tyrion Lannister", "Joffrey Baratheon"]
+    },
+    {
+      "event": "Tyrion slaps Joffrey",
+      "participants": ["Tyrion Lannister", "Joffrey Baratheon"]
+    },
+    {
+      "event": "Cersei shares story of her dead son",
+      "participants": ["Cersei Lannister", "Catelyn Stark"]
+    },
+    {
+      "event": "Jon gifts Needle to Arya",
+      "participants": ["Jon Snow", "Arya Stark"]
+    },
+    {
+      "event": "Farewells before departures",
+      "participants": ["Jon Snow", "Robb Stark", "Eddard Stark", "Catelyn Stark"]
+    },
+    {
+      "event": "Assassination attempt on Bran",
+      "participants": ["Catelyn Stark", "Bran Stark", "Summer (direwolf)", "Assassin"]
+    },
+    {
+      "event": "Catelyn finds blonde hair evidence",
+      "participants": ["Catelyn Stark", "Robb Stark", "Theon Greyjoy", "Maester Luwin", "Rodrik Cassel"]
+    }
+  ],
+  "The Kingsroad": [
+    {
+      "event": "Robert discusses Daenerys threat",
+      "participants": ["Robert Baratheon", "Eddard Stark"]
+    },
+    {
+      "event": "Jon and Tyrion travel to the Wall",
+      "participants": ["Jon Snow", "Tyrion Lannister", "Benjen Stark"]
+    },
+    {
+      "event": "Incident at the Crossroads Inn",
+      "participants": ["Joffrey Baratheon", "Sansa Stark", "Arya Stark", "Mycah", "Sandor Clegane", "Ilyn Payne"]
+    },
+    {
+      "event": "Nymeria attacks Joffrey",
+      "participants": ["Arya Stark", "Joffrey Baratheon", "Nymeria (direwolf)"]
+    },
+    {
+      "event": "Lady's execution",
+      "participants": ["Eddard Stark", "Sansa Stark", "Robert Baratheon", "Cersei Lannister"]
+    }
+  ],
+  "The Wall": [
+    {
+      "event": "Arrival at the Wall",
+      "participants": ["Jon Snow", "Tyrion Lannister", "Benjen Stark"]
+    }
+  ]
+}

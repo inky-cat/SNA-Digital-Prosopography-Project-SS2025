@@ -1,0 +1,88 @@
+{
+  "Beyond the Wall": [
+    {
+      "event": "Jon questioned by wildlings",
+      "participants": ["Jon Snow", "Tormund Giantsbane", "Ygritte", "Orell"]
+    },
+    {
+      "event": "Jon and Ygritte's first time",
+      "participants": ["Jon Snow", "Ygritte"]
+    }
+  ],
+  "Slaver's Bay": [
+    {
+      "event": "Jorah and Barristan discuss past battles",
+      "participants": ["Jorah Mormont", "Barristan Selmy"]
+    },
+    {
+      "event": "Daenerys meets Grey Worm",
+      "participants": ["Daenerys Targaryen", "Grey Worm", "Missandei"]
+    }
+  ],
+  "Riverrun": [
+    {
+      "event": "Karstark murders Lannister prisoners",
+      "participants": ["Rickard Karstark", "Martyn Lannister", "Willem Lannister"]
+    },
+    {
+      "event": "Robb executes Karstark",
+      "participants": ["Robb Stark", "Rickard Karstark", "Catelyn Stark", "Talisa Stark", "Edmure Tully"]
+    },
+    {
+      "event": "Robb discusses strategy with Talisa",
+      "participants": ["Robb Stark", "Talisa Stark"]
+    }
+  ],
+  "Harrenhal": [
+    {
+      "event": "Jaime and Brienne meet Roose Bolton",
+      "participants": ["Jaime Lannister", "Brienne of Tarth", "Roose Bolton", "Locke"]
+    },
+    {
+      "event": "Jaime's wound treated by Qyburn",
+      "participants": ["Jaime Lannister", "Qyburn"]
+    },
+    {
+      "event": "Jaime and Brienne's bathhouse confession",
+      "participants": ["Jaime Lannister", "Brienne of Tarth"]
+    }
+  ],
+  "Riverlands": [
+    {
+      "event": "The Hound's trial by combat",
+      "participants": ["Sandor Clegane", "Beric Dondarrion", "Thoros of Myr", "Arya Stark", "Gendry"]
+    },
+    {
+      "event": "Gendry decides to stay with Brotherhood",
+      "participants": ["Gendry", "Arya Stark", "Beric Dondarrion"]
+    }
+  ],
+  "Dragonstone": [
+    {
+      "event": "Stannis visits Selyse",
+      "participants": ["Stannis Baratheon", "Selyse Baratheon"]
+    },
+    {
+      "event": "Shireen visits Davos in dungeon",
+      "participants": ["Shireen Baratheon", "Davos Seaworth"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Cersei confronts Littlefinger",
+      "participants": ["Cersei Lannister", "Petyr Baelish"]
+    },
+    {
+      "event": "Sansa and Margaery discuss marriage plans",
+      "participants": ["Sansa Stark", "Margaery Tyrell", "Loras Tyrell"]
+    },
+    {
+      "event": "Tyrion negotiates with Olenna",
+      "participants": ["Tyrion Lannister", "Olenna Tyrell"]
+    },
+    {
+      "event": "Tywin arranges marriages for Tyrion and Cersei",
+      "participants": ["Tywin Lannister", "Tyrion Lannister", "Cersei Lannister"]
+    }
+  ]
+}

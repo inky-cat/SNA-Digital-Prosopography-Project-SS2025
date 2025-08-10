@@ -1,0 +1,62 @@
+{
+  "In Yunkai": [
+    {
+      "event": "Daenerys plans the attack on Yunkai",
+      "participants": ["Daenerys Targaryen", "Daario Naharis", "Jorah Mormont", "Grey Worm", "Barristan Selmy"]
+    },
+    {
+      "event": "Jorah, Daario and Grey Worm infiltrate Yunkai",
+      "participants": ["Jorah Mormont", "Daario Naharis", "Grey Worm"]
+    },
+    {
+      "event": "Daenerys learns of Yunkai's fall",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont", "Grey Worm", "Daario Naharis", "Barristan Selmy"]
+    }
+  ],
+  "Beyond the Wall": [
+    {
+      "event": "Sam and Gilly travel toward the Nightfort",
+      "participants": ["Samwell Tarly", "Gilly"]
+    }
+  ],
+  "In the Gift": [
+    {
+      "event": "Bran's group takes shelter in an abandoned mill",
+      "participants": ["Bran Stark", "Osha", "Meera Reed", "Jojen Reed", "Hodor"]
+    },
+    {
+      "event": "Jon and the wildlings attack a horse breeder",
+      "participants": ["Jon Snow", "Ygritte", "Tormund", "Orell"]
+    },
+    {
+      "event": "Jon betrays the wildlings and escapes",
+      "participants": ["Jon Snow", "Ygritte", "Tormund", "Orell", "Summer", "Shaggydog"]
+    },
+    {
+      "event": "Bran's group splits up",
+      "participants": ["Bran Stark", "Osha", "Rickon Stark", "Meera Reed", "Jojen Reed"]
+    }
+  ],
+  "In the Riverlands": [
+    {
+      "event": "Robb and Catelyn discuss strategy",
+      "participants": ["Robb Stark", "Catelyn Stark"]
+    },
+    {
+      "event": "The Starks arrive at the Twins",
+      "participants": ["Robb Stark", "Catelyn Stark", "Edmure Tully", "Walder Frey"]
+    },
+    {
+      "event": "Edmure's wedding feast",
+      "participants": ["Edmure Tully", "Roslin Frey", "Robb Stark", "Catelyn Stark", "Walder Frey"]
+    },
+    {
+      "event": "The Red Wedding massacre",
+      "participants": ["Robb Stark", "Catelyn Stark", "Talisa Stark", "Walder Frey", "Roose Bolton", "Lothar Frey", "Black Walder Rivers"]
+    },
+    {
+      "event": "Arya and the Hound witness the massacre",
+      "participants": ["Arya Stark", "Sandor Clegane"]
+    }
+  ]
+}

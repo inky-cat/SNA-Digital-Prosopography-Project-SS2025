@@ -1,0 +1,64 @@
+{
+  "In the Riverlands": [
+    {
+      "event": "Arya is held captive by Sandor Clegane",
+      "participants": ["Arya Stark", "Sandor Clegane"]
+    },
+    {
+      "event": "Sandor reveals his plan to ransom Arya to the Starks",
+      "participants": ["Arya Stark", "Sandor Clegane"]
+    }
+  ],
+  "In Yunkai": [
+    {
+      "event": "Daenerys spies on the Second Sons",
+      "participants": ["Daenerys Targaryen", "Jorah Mormont", "Barristan Selmy"]
+    },
+    {
+      "event": "Daenerys meets with the Second Sons' captains",
+      "participants": ["Daenerys Targaryen", "Mero", "Prendahl na Ghezn", "Daario Naharis", "Missandei"]
+    },
+    {
+      "event": "Daario betrays his captains and swears fealty to Daenerys",
+      "participants": ["Daenerys Targaryen", "Daario Naharis", "Missandei"]
+    }
+  ],
+  "On Dragonstone": [
+    {
+      "event": "Melisandre and Gendry arrive at Dragonstone",
+      "participants": ["Melisandre", "Gendry", "Stannis Baratheon"]
+    },
+    {
+      "event": "Stannis visits Davos in his cell",
+      "participants": ["Stannis Baratheon", "Davos Seaworth"]
+    },
+    {
+      "event": "Melisandre performs the leech ritual",
+      "participants": ["Melisandre", "Gendry", "Stannis Baratheon", "Davos Seaworth"]
+    }
+  ],
+  "In King's Landing": [
+    {
+      "event": "Tyrion and Sansa's wedding",
+      "participants": ["Tyrion Lannister", "Sansa Stark", "Joffrey Baratheon", "Tywin Lannister", "Cersei Lannister", "Margaery Tyrell"]
+    },
+    {
+      "event": "Tyrion threatens Joffrey at the wedding feast",
+      "participants": ["Tyrion Lannister", "Joffrey Baratheon", "Sansa Stark", "Tywin Lannister", "Cersei Lannister"]
+    },
+    {
+      "event": "Tyrion and Sansa's unconsummated marriage",
+      "participants": ["Tyrion Lannister", "Sansa Stark", "Shae"]
+    }
+  ],
+  "Beyond the Wall": [
+    {
+      "event": "Sam and Gilly take refuge near a heart tree",
+      "participants": ["Samwell Tarly", "Gilly"]
+    },
+    {
+      "event": "Sam kills a White Walker with dragonglass",
+      "participants": ["Samwell Tarly", "Gilly", "White Walker"]
+    }
+  ]
+}

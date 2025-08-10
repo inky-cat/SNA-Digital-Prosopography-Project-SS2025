@@ -1,0 +1,66 @@
+{
+  "King's Landing": [
+    {
+      "event": "Tywin and Olenna negotiate marriages",
+      "participants": ["Tywin Lannister", "Olenna Tyrell", "Cersei Lannister", "Loras Tyrell"]
+    },
+    {
+      "event": "Sansa and Loras discuss wedding plans",
+      "participants": ["Sansa Stark", "Loras Tyrell"]
+    },
+    {
+      "event": "Tyrion confronts Cersei about assassination attempt",
+      "participants": ["Tyrion Lannister", "Cersei Lannister"]
+    },
+    {
+      "event": "Tyrion informs Sansa of marriage arrangement",
+      "participants": ["Tyrion Lannister", "Sansa Stark", "Shae"]
+    },
+    {
+      "event": "Varys and Littlefinger's throne room conversation",
+      "participants": ["Varys", "Petyr Baelish"]
+    },
+    {
+      "event": "Joffrey murders Ros",
+      "participants": ["Joffrey Baratheon", "Ros"]
+    }
+  ],
+  "Riverlands": [
+    {
+      "event": "Arya trains with Anguy",
+      "participants": ["Arya Stark", "Anguy"]
+    },
+    {
+      "event": "Melisandre takes Gendry",
+      "participants": ["Melisandre", "Gendry", "Thoros of Myr", "Beric Dondarrion"]
+    },
+    {
+      "event": "Robb negotiates with Freys",
+      "participants": ["Robb Stark", "Edmure Tully", "Black Walder Frey", "Lothar Frey"]
+    },
+    {
+      "event": "Bolton plans Jaime's release",
+      "participants": ["Roose Bolton", "Jaime Lannister", "Brienne of Tarth"]
+    }
+  ],
+  "The North": [
+    {
+      "event": "Bran's group tensions",
+      "participants": ["Bran Stark", "Jojen Reed", "Meera Reed", "Osha"]
+    },
+    {
+      "event": "Theon continues to be tortured",
+      "participants": ["Theon Greyjoy", "Boy torturer"]
+    }
+  ],
+  "Beyond the Wall": [
+    {
+      "event": "Sam and Gilly camp journey",
+      "participants": ["Samwell Tarly", "Gilly"]
+    },
+    {
+      "event": "Wildlings climb the Wall",
+      "participants": ["Jon Snow", "Ygritte", "Tormund Giantsbane", "Orell"]
+    }
+  ]
+}

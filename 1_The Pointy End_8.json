@@ -1,0 +1,86 @@
+{
+  "The Wall": [
+    {
+      "event": "Wight attack at Castle Black",
+      "participants": ["Jon Snow", "Jeor Mormont", "Samwell Tarly", "Alliser Thorne"]
+    },
+    {
+      "event": "Jon learns of Ned's arrest",
+      "participants": ["Jon Snow", "Jeor Mormont"]
+    }
+  ],
+  "The Eyrie": [
+    {
+      "event": "Catelyn argues with Lysa",
+      "participants": ["Catelyn Stark", "Lysa Arryn"]
+    }
+  ],
+  "Mountains of the Moon": [
+    {
+      "event": "Tyrion recruits hill tribes",
+      "participants": ["Tyrion Lannister", "Bronn", "Shagga"]
+    }
+  ],
+  "Winterfell": [
+    {
+      "event": "Robb summons northern banners",
+      "participants": ["Robb Stark", "Maester Luwin"]
+    },
+    {
+      "event": "Greatjon Umber's challenge",
+      "participants": ["Robb Stark", "Greatjon Umber", "Bran Stark"]
+    },
+    {
+      "event": "Osha warns Bran about the North",
+      "participants": ["Bran Stark", "Osha", "Hodor"]
+    }
+  ],
+  "The Neck": [
+    {
+      "event": "Robb's army meets Catelyn",
+      "participants": ["Robb Stark", "Catelyn Stark", "Rodrik Cassel"]
+    }
+  ],
+  "Lannister Camp": [
+    {
+      "event": "Tyrion rejoins Tywin's army",
+      "participants": ["Tyrion Lannister", "Tywin Lannister", "Kevan Lannister"]
+    }
+  ],
+  "Lhazar": [
+    {
+      "event": "Dothraki raid village",
+      "participants": ["Daenerys Targaryen", "Khal Drogo", "Jorah Mormont"]
+    },
+    {
+      "event": "Drogo wounded in duel",
+      "participants": ["Khal Drogo", "Mago", "Daenerys Targaryen"]
+    },
+    {
+      "event": "Mirri Maz Duur treats Drogo",
+      "participants": ["Daenerys Targaryen", "Mirri Maz Duur", "Khal Drogo"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Syrio defends Arya",
+      "participants": ["Arya Stark", "Syrio Forel", "Meryn Trant"]
+    },
+    {
+      "event": "Varys visits Ned in prison",
+      "participants": ["Eddard Stark", "Varys"]
+    },
+    {
+      "event": "Sansa writes letter to Robb",
+      "participants": ["Sansa Stark", "Cersei Lannister", "Petyr Baelish"]
+    },
+    {
+      "event": "Barristan Selmy dismissed",
+      "participants": ["Barristan Selmy", "Joffrey Baratheon", "Cersei Lannister"]
+    },
+    {
+      "event": "Sansa pleads for Ned's life",
+      "participants": ["Sansa Stark", "Joffrey Baratheon"]
+    }
+  ]
+}

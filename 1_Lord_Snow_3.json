@@ -1,0 +1,58 @@
+{
+  "King's Landing": [
+    {
+      "event": "Stark party arrives; Small Council meeting",
+      "participants": ["Eddard Stark", "Jaime Lannister", "Petyr Baelish", "Grand Maester Pycelle", "Renly Baratheon", "Varys"]
+    },
+    {
+      "event": "Cersei advises Joffrey on ruling",
+      "participants": ["Cersei Lannister", "Joffrey Baratheon"]
+    },
+    {
+      "event": "Arya's sword training with Syrio Forel",
+      "participants": ["Arya Stark", "Syrio Forel", "Eddard Stark"]
+    },
+    {
+      "event": "Catelyn and Littlefinger conspire",
+      "participants": ["Catelyn Stark", "Petyr Baelish", "Rodrik Cassel", "Varys"]
+    },
+    {
+      "event": "Robert and Barristan reminisce",
+      "participants": ["Robert Baratheon", "Barristan Selmy", "Jaime Lannister"]
+    }
+  ],
+  "Winterfell": [
+    {
+      "event": "Bran awakens with no memory",
+      "participants": ["Bran Stark", "Old Nan", "Robb Stark"]
+    }
+  ],
+  "The Wall": [
+    {
+      "event": "Jon trains with Night's Watch",
+      "participants": ["Jon Snow", "Alliser Thorne", "Jeor Mormont", "Tyrion Lannister"]
+    },
+    {
+      "event": "Benjen departs for ranging",
+      "participants": ["Benjen Stark", "Jon Snow", "Yoren"]
+    },
+    {
+      "event": "Tyrion discusses White Walkers",
+      "participants": ["Tyrion Lannister", "Jeor Mormont", "Maester Aemon"]
+    }
+  ],
+  "The Dothraki Sea": [
+    {
+      "event": "Daenerys asserts authority",
+      "participants": ["Daenerys Targaryen", "Viserys Targaryen", "Rakharo"]
+    },
+    {
+      "event": "Daenerys reveals pregnancy",
+      "participants": ["Daenerys Targaryen", "Khal Drogo", "Irri"]
+    },
+    {
+      "event": "Jorah discusses warfare",
+      "participants": ["Jorah Mormont", "Rakharo"]
+    }
+  ]
+}

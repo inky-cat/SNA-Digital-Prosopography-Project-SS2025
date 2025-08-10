@@ -1,0 +1,70 @@
+{
+  "King's Landing": [
+    {
+      "event": "Tyrion recovers from his wounds",
+      "participants": ["Tyrion Lannister", "Shae", "Pycelle", "Varys"]
+    },
+    {
+      "event": "Joffrey rewards his allies",
+      "participants": ["Joffrey Baratheon", "Tywin Lannister", "Petyr Baelish", "Loras Tyrell", "Cersei Lannister", "Sansa Stark"]
+    },
+    {
+      "event": "Varys visits Ros",
+      "participants": ["Varys", "Ros"]
+    }
+  ],
+  "Dragonstone": [
+    {
+      "event": "Stannis confronts Melisandre",
+      "participants": ["Stannis Baratheon", "Melisandre"]
+    }
+  ],
+  "Westerlands": [
+    {
+      "event": "Robb marries Talisa",
+      "participants": ["Robb Stark", "Talisa Maegyr", "Catelyn Stark"]
+    }
+  ],
+  "Riverlands": [
+    {
+      "event": "Brienne and Jaime encounter Stark soldiers",
+      "participants": ["Brienne of Tarth", "Jaime Lannister"]
+    }
+  ],
+  "Winterfell": [
+    {
+      "event": "Theon betrayed by his men",
+      "participants": ["Theon Greyjoy", "Dagmer", "Maester Luwin"]
+    },
+    {
+      "event": "Bran and Rickon discover Luwin dying",
+      "participants": ["Bran Stark", "Rickon Stark", "Osha", "Hodor", "Maester Luwin"]
+    }
+  ],
+  "Harrenhal": [
+    {
+      "event": "Arya meets Jaqen for the last time",
+      "participants": ["Arya Stark", "Jaqen H'ghar", "Gendry", "Hot Pie"]
+    }
+  ],
+  "Qarth": [
+    {
+      "event": "Daenerys in the House of the Undying",
+      "participants": ["Daenerys Targaryen", "Pyat Pree"]
+    },
+    {
+      "event": "Daenerys confronts Xaro",
+      "participants": ["Daenerys Targaryen", "Xaro Xhoan Daxos", "Doreah", "Jorah Mormont"]
+    }
+  ],
+  "Beyond the Wall": [
+    {
+      "event": "Jon kills Qhorin",
+      "participants": ["Jon Snow", "Qhorin Halfhand", "Ygritte", "Rattleshirt"]
+    },
+    {
+      "event": "Sam encounters White Walkers",
+      "participants": ["Samwell Tarly", "White Walker", "Grenn", "Eddison Tollett"]
+    }
+  ]
+}

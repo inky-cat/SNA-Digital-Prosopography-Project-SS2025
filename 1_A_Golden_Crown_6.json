@@ -1,0 +1,56 @@
+{
+  "King's Landing": [
+    {
+      "event": "Ned awakens after Lannister attack",
+      "participants": ["Eddard Stark", "Robert Baratheon", "Cersei Lannister"]
+    },
+    {
+      "event": "Arya's sword training with Syrio",
+      "participants": ["Arya Stark", "Syrio Forel"]
+    },
+    {
+      "event": "Small Council addresses Mountain's raids",
+      "participants": ["Eddard Stark", "Petyr Baelish", "Grand Maester Pycelle"]
+    },
+    {
+      "event": "Joffrey's apology to Sansa",
+      "participants": ["Joffrey Baratheon", "Sansa Stark"]
+    }
+  ],
+  "Crownlands (Hunting Party)": [
+    {
+      "event": "Robert's drunken hunting trip",
+      "participants": ["Robert Baratheon", "Renly Baratheon", "Barristan Selmy", "Lancel Lannister"]
+    }
+  ],
+  "Winterfell": [
+    {
+      "event": "Wildling encounter",
+      "participants": ["Bran Stark", "Robb Stark", "Theon Greyjoy", "Osha"]
+    },
+    {
+      "event": "Ros departs for King's Landing",
+      "participants": ["Theon Greyjoy", "Ros"]
+    }
+  ],
+  "Eyrie": [
+    {
+      "event": "Tyrion's trial by combat",
+      "participants": ["Tyrion Lannister", "Lysa Arryn", "Bronn", "Vardis Egen"]
+    }
+  ],
+  "Vaes Dothrak": [
+    {
+      "event": "Dany's dragon egg ritual",
+      "participants": ["Daenerys Targaryen", "Irri"]
+    },
+    {
+      "event": "Dothraki prophecy ceremony",
+      "participants": ["Daenerys Targaryen", "Khal Drogo", "Viserys Targaryen", "Jorah Mormont"]
+    },
+    {
+      "event": "Viserys' golden crown",
+      "participants": ["Viserys Targaryen", "Khal Drogo", "Daenerys Targaryen", "Qotho"]
+    }
+  ]
+}

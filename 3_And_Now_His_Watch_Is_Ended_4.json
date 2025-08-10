@@ -1,0 +1,72 @@
+{
+  "Riverlands": [
+    {
+      "event": "Jaime suffers after losing his hand",
+      "participants": ["Jaime Lannister", "Brienne of Tarth", "Locke", "Bolton soldiers"]
+    },
+    {
+      "event": "Brotherhood Without Banners trial for Sandor Clegane",
+      "participants": ["Arya Stark", "Sandor Clegane", "Beric Dondarrion", "Thoros of Myr", "Gendry"]
+    }
+  ],
+  "King's Landing": [
+    {
+      "event": "Varys's revenge on the sorcerer",
+      "participants": ["Tyrion Lannister", "Varys", "Sorcerer"]
+    },
+    {
+      "event": "Varys and Ros discuss Littlefinger's plans",
+      "participants": ["Varys", "Ros", "Podrick Payne"]
+    },
+    {
+      "event": "Joffrey and Margaery tour the Great Sept",
+      "participants": ["Joffrey Baratheon", "Margaery Tyrell", "Cersei Lannister", "Olenna Tyrell"]
+    },
+    {
+      "event": "Tywin and Cersei discuss family legacy",
+      "participants": ["Tywin Lannister", "Cersei Lannister"]
+    },
+    {
+      "event": "Varys warns Olenna about Littlefinger",
+      "participants": ["Varys", "Olenna Tyrell"]
+    },
+    {
+      "event": "Margaery proposes marriage to Sansa",
+      "participants": ["Margaery Tyrell", "Sansa Stark"]
+    }
+  ],
+  "The North": [
+    {
+      "event": "Bran's vision with Jojen",
+      "participants": ["Bran Stark", "Jojen Reed", "Meera Reed"]
+    },
+    {
+      "event": "Theon's false escape",
+      "participants": ["Theon Greyjoy", "Boy torturer"]
+    }
+  ],
+  "Beyond the Wall": [
+    {
+      "event": "Tensions at Craster's Keep",
+      "participants": ["Jeor Mormont", "Samwell Tarly", "Grenn", "Eddison Tollett", "Rast", "Karl Tanner", "Craster"]
+    },
+    {
+      "event": "Mutiny at Craster's Keep",
+      "participants": ["Jeor Mormont", "Samwell Tarly", "Gilly", "Rast", "Karl Tanner"]
+    }
+  ],
+  "Astapor": [
+    {
+      "event": "Daenerys acquires the Unsullied",
+      "participants": ["Daenerys Targaryen", "Kraznys mo Nakloz", "Missandei", "Jorah Mormont", "Barristan Selmy", "Unsullied"]
+    },
+    {
+      "event": "Daenerys sacks Astapor",
+      "participants": ["Daenerys Targaryen", "Drogon", "Unsullied", "Slave masters"]
+    },
+    {
+      "event": "Daenerys frees the Unsullied",
+      "participants": ["Daenerys Targaryen", "Unsullied"]
+    }
+  ]
+}
